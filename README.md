@@ -38,3 +38,9 @@
 pip install -r requirements.txt
 pythonw main.py
 ```
+
+## 版权声明
+
+© 2026 wudimaidanglao. All rights reserved.
+
+本仓库未授予开源许可证。仓库内的图片、声音等素材（包括 `clothes/`、`sounds/` 中的文件及宣传图、介绍图）版权归作者所有，未经作者书面许可，禁止商用、转载、再发布或用于其他项目。欢迎下载桌宠自用、学习源码；如需使用素材，请先联系作者。
